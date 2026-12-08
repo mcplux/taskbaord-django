@@ -16,7 +16,7 @@
           {% endif %}
           {% if page.hero_cta_label and page.hero_cta_url %}
             <a href="{{ page.hero_cta_url }}"
-               class="mt-8 inline-block rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600  p-2.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:from-indigo-700 hover:to-purple-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+               class="mt-8 inline-block rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 p-2.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:from-indigo-700 hover:to-purple-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
               {{ page.hero_cta_label }}
             </a>
           {% endif %}
@@ -51,8 +51,8 @@
                 {{ page.login_body|safe }}
               </div>
             {% endif %}
-            <a href="{% url 'auth:login' %}" type="button"
-               class="mt-8 inline-block rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600  p-2.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:from-indigo-700 hover:to-purple-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+            <a href="{% url 'auth:login' %}"
+               class="mt-8 inline-block rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 p-2.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:from-indigo-700 hover:to-purple-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
               {{ page.login_button_label }}
             </a>
           </div>
