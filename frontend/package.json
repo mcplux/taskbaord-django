@@ -10,6 +10,7 @@
     "api:generate": "openapi-typescript ../schema.json -o src/dashboard/lib/api/schema.d.ts"
   },
   "dependencies": {
+    "@iconify-json/mdi": "^1.2.3",
     "alpinejs": "^3.17.5",
     "htmx.org": "^2.0.11",
     "openapi-fetch": "^0.17.0",
