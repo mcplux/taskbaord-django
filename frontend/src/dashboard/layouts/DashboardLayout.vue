@@ -1,8 +1,11 @@
 <script lang="ts" setup>
 import { onMounted, onUnmounted, ref, watchEffect } from 'vue'
+import { useTheme } from '../composables/useTheme.ts'
 
 const desktopQuery = window.matchMedia('(min-width: 64rem)')
 const hour = new Date().getHours()
+
+const { theme, cycleTheme } = useTheme()
 
 const isDesktop = ref(desktopQuery.matches)
 const isOpen = ref(isDesktop.value)
@@ -89,8 +92,10 @@ const toggleSidebar = () => {
         </p>
       </div>
 
-      <button type="button" class="btn-icon" @click="() => console.log('Hello world!')">
-        <span class="icon-[lucide--monitor]"></span>
+      <button type="button" class="btn-icon" @click="cycleTheme">
+        <span v-if="theme === 'system'" class="icon-[lucide--monitor]"></span>
+        <span v-else-if="theme === 'light'" class="icon-[lucide--sun]"></span>
+        <span v-else-if="theme === 'dark'" class="icon-[lucide--moon]"></span>
       </button>
     </header>
     <main class="flex-1 px-4 py-8 sm:px-6 lg:px-8">
